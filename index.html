@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <title>Queen</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class=" p-5">
+
+        <nav class="container d-flex justify-content-between align-items-center">
+            <img src="Queenstarhwd.jpg" class="nav-img " loading="lazy" width="200px" height="200px">
+            <ul class="nav mt-5">
+                <li class="nav-item"><a class="nav-link" href="#inicio">Início</a></li>
+                <li class="nav-item"><a class="nav-link" href="#galeria">Galeria</a></li>
+                <li class="nav-item"><a class="nav-link" href="#contato">Contato</a></li>
+            </ul>
+            <div id="acessibilidade" class="menu-acessibilidade">
+                <button id="botao-acessibilidade" class="btn btn-primary fw-bold rotacao-botao">acessibilidade</button>
+                <div id="opcoes-acessibilidade" class="opcoes-acessibilidade apresenta-lista">
+                    <button id="aumentar-fonte" class="btn btn-primary fw-bold">A+</button>
+                    <button id="diminuir-fonte" class="btn btn-primary fw-bold">A-</button>
+           
+                </div>
+            </div>
+        </nav>
+
+    </header>
+
+
+    <main class="container my-5">
+
+        <section id="inicio" class="my-5">
+            <div class="inicio-fundo d-flex justify-content-between align-items-center">
+                <div class="esquerda-conteudo">
+                    <h1 class="display-4 text-black fst-italic fw-bold"> Boas-vindas ao</h1>
+                    <img src="Queen_logo.svg" class="mb-3" width="563" height="278" loading="lazy"
+                    alt="A imagem apresenta a logo da banda músical Queen em letras maíusculas"
+                    title="Logo Queen - CC0 Domínio Público / Acervo Arquivo Nacional">
+
+                    <a href="#Queen" class="btn btn-primary btn-lg botao-inicio fw-semibold">Quero
+                        conhecer!</a>
+                </div>
+
+            </div>
+        </section>
+
+        <section id="Queen" class="my-5 pt-6 secao-Queen">
+            <div class="container d-flex align-items-center ">
+                <div class="col-4 d-flex justify-content-center ">
+                    <img src="3474558151_220d8ed0e2_w.jpg" class="rounded-pill" width="273" height="331" loading="lazy"
+                    alt="a imagem mostra os quatro integrantes da banda Queen juntos, posando para uma foto."
+                    title="Queen(Brian,Freddie,John,Roger) - CC0 Domínio Público / Acervo Arquivo Nacional">
+                </div>
+                <div class="col-5">
+                    <h2>O Que É Queen?</h2>
+                    <p class="p-2"> Queen é uma banda que foi formada em 1970, em Londres, tendo  Freddie Mercurye como vocalista e pianista, Brian May como guitarrista, Roger Taylor como baterista e John Deacon como baixista. Eles ficaram famosos por seu estilo musical variado, misturando rock, ópera, pop, e outros gêneros, além das apresetações teatrais e videoclipes inovadores. Alguns dos seus sucessos são 'Bohemian Rhapsody', 'We Will Rock You', 'We Are the Champions' e 'I Want to Break Free'. </p>
+                   <p class="p-1">O grupo vendeu mais de 300 milhões de discos e são considerados uma das maiores bandas da história do rock.</p>
+                </div>
+            </div>
+        </section>
+
+        <style>
+    #galeria img {
+      height: 280px;
+      width: 100%;
+      object-fit: cover;
+    }
+  </style>
+
+        <section id="galeria">
+            <h2 class="text-center pt-5">Galeria</h2>
+            <div class="container p-3 mt-3 fundo-galeria ">
+
+                <div class="row justify-content-md-center">
+                    <div class="col-md-4">
+                        <img src="Queen_A_Night_At_The_Opera_(1975_Elektra_publicity_photo_02).jpg"
+                            class="img-fluid rounded-5" loading="lazy"
+                            alt="O grupo musical Queen, em uma foto promocional de 1975 para seu álbum A Night At The Opera"
+                            title="Queen A Night At The Opera - CC0 Domínio Público / Acervo Arquivo Nacional">
+                    </div>
+                    <div class="col-md-4">
+                        <img src="QueenPerforming1977.jpg" class="img-fluid rounded-5"
+                            loading="lazy"
+                            alt="A imagem mostra três integrantes da banda Queen se apresentando em New Haven, Connecticut"
+                            title="Queen Performing 1977 - CC0 Domínio Público / Acervo Arquivo Nacional">
+                    </div>
+                </div>
+                <div class="row mt-4  justify-content-md-center">
+                    <div class="col-md-4">
+                        <img src="Queen_maradona.jpg" class="img-fluid rounded-5"
+                            loading="lazy"
+                            alt=" A banda Queen (com Freddy Mercury vestindo uma camisa da Argentina) encontrando Diego Maradona (vestindo uma camisa da bandeira do Reino Unido) antes de seu último show na Argentina durante a The Game Tour ."
+                            title="Queen Maradona - CC0 Domínio Público / Acervo Arquivo Nacional">
+                    </div>
+                    <div class="col-md-4">
+                        <img src="Queen_News_Of_The_World_(1977_Press_Kit_Photo_01).jpg" 
+                            class="img-fluid rounded-5" loading="lazy"
+                           alt="Foto da banda musical Queen, por volta de 1977, com os quatro integrantes da banda. Da esquerda para a direita: Freddie Mercury, John Deacon, Brian May e Roger Taylor." 
+                           title="Queen News Of The World 1977 - CC0 Domínio Público / Acervo Arquivo Nacional">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contato">
+            <div class="container p-5 d-flex justify-content-center">
+                <div class="col-md-8 col-lg-10 rounded-5 formulario"> <!-- Caixa do formulário com 60% de largura -->
+                    <h2 class="mb-3">Entre em contato</h2>
+                    <form>
+                        <div class="form-group mb-3">
+                            <label for="nome">Nome</label>
+                            <input type="text" id="nome" name="nome" class="form-control rounded-3 mt-1"
+                                placeholder="Digite seu nome completo">
+                        </div>
+                        <div class="form-group mb-3">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" class="form-control rounded-3 mt-1"
+                                placeholder="Digite seu email">
+                        </div>
+                        <div class="form-group mb-3">
+                            <label for="mensagem">Mensagem</label>
+                            <textarea id="mensagem" name="mensagem" class="form-control rounded-4 mt-2" rows="4"
+                                placeholder="Escreva sua mensagem"></textarea>
+                        </div>
+                        <div class="d-grid gap-2">
+                            <button type="submit" class="btn btn-primary btn-lg rounded-pill">Enviar
+                                mensagem</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="text-center p-3 fst-italic">
+        <p>Acesse nossas redes:</p>
+        <i class="bi bi-whatsapp"></i>
+        <i class="bi bi-instagram"></i>
+        <i class="bi bi-tiktok"></i>
+        <p class="mt-3">Desenvolvido por aluna Beatriz G. Projeto fictício sem fins comerciais.</p>
+    </footer>
+    <script src="script.js"></script>
+
+</body>
+
+</html>
